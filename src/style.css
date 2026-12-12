@@ -407,6 +407,7 @@ button {
 .section-heading h1 {
   font-size: 23px;
   font-weight: 900;
+  color: #000;
   margin: 0;
 
   display: flex;
@@ -530,6 +531,7 @@ button {
 .product-info h2 {
   font-size: 16px;
   font-weight: 900;
+  color: #26342d;
 
   margin: 0 0 7px;
 
@@ -576,6 +578,7 @@ button {
 
 .price-line b {
   font-size: 18px;
+  color: #26342d;
 }
 
 .price-line del {
